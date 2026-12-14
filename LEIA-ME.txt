@@ -1,0 +1,50 @@
+PROSPECTA CRM - buscador de clientes + CRM + dashboard
+=======================================================
+
+COMO ABRIR (2 minutos, não precisa instalar nada)
+1. Descompacte a pasta (clique direito > Extrair tudo).
+2. Dê dois cliques no arquivo  index.html  (abre no navegador).
+   Use o Google Chrome. NÃO abra dentro do WhatsApp, e-mail ou pré-visualização,
+   porque lá a internet é bloqueada e a busca não funciona.
+3. Pronto. Os menus ficam à esquerda: Dashboard, Buscar leads, CRM, Configurações.
+
+COMO USAR
+1. Buscar leads: escolha Estado, Cidade e Nicho (barbearia, advocacia etc.) e clique em Buscar.
+   - O programa acha empresas no OpenStreetMap (grátis).
+   - Descarta sozinho as empresas com telefone inválido ou sem telefone.
+   - Pesquisa na web se cada empresa tem site: "Tem site", "Sem site" ou "Site não verificado".
+   - Cada empresa recebe uma nota de 50 a 100. Clique nos três pontinhos (...) para ver por quê.
+2. Clique em "+ CRM" (ou marque várias e use "Enviar selecionados pro CRM").
+3. CRM: arraste os cards entre as colunas (Base, Abordado, Agendado, Follow Up, Convertido, Perdido).
+   Botões: WhatsApp (já com mensagem pronta), Conferir no Google, Anotar, Excluir.
+4. Dashboard: funil, taxas e leads por nicho.
+
+IMPORTANTE (leia)
+- Seus dados (CRM, configurações) ficam salvos SÓ no navegador deste computador.
+  Se limpar o histórico do navegador ou trocar de computador, começa vazio.
+  Cada pessoa que abrir o programa tem o seu próprio CRM separado.
+- A verificação de telefone confere se o número é POSSÍVEL (DDD existe, tamanho certo, não é
+  999999999 etc.). Ela NÃO sabe se a linha está ativa nem se tem WhatsApp.
+- A pesquisa gratuita de site depende de serviços de terceiros e pode ser bloqueada ou errar
+  (um site com endereço diferente do nome da empresa pode passar batido).
+  Quando não consegue conferir, o programa avisa e deixa "Site não verificado".
+  Antes de abordar alguém como "sem site", clique em "Conferir no Google".
+- Cidade pequena pode ter poucas empresas cadastradas no OpenStreetMap. Veja a seção abaixo.
+
+PARA TER MAIS EMPRESAS (opcional)
+- Configurações > "Base própria": importe um arquivo CSV com empresas
+  (colunas aceitas: nome, telefone, email, cidade, uf, nicho, endereço, site, nota, avaliações).
+  Em exemplos/ tem um arquivo de teste (barbearias de Varginha-MG).
+  A busca "Combinado" junta essa lista com o OpenStreetMap e completa telefones que faltam.
+- ferramentas/cnpj_para_csv.py: programa (precisa de Python) que gera esse CSV a partir da
+  base pública de CNPJ da Receita Federal. As instruções estão no começo do arquivo.
+- Google Places (opcional, mais preciso): em Configurações, cole uma chave de API do Google
+  (Places API (New)). O Google cobra por uso acima da cota gratuita: configure alerta de orçamento.
+
+COMO COLOCAR NA INTERNET (opcional, grátis, GitHub Pages)
+1. Crie uma conta em github.com e um repositório PÚBLICO (ex.: prospecta).
+2. "Add file > Upload files" e envie o index.html.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Em 1 a 2 minutos o link  https://SEU-USUARIO.github.io/prospecta/  abre o programa.
+   (Não coloque a chave do Google dentro do arquivo antes de subir.)
+   Os leads continuam salvos só no navegador de cada pessoa.
